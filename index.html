@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Exam</title>
+</head>
+<body>
+
+    <h2>Final Exam</h2>
+
+    <section class="main">
+        <h2>Welcome Form</h2>
+        <form id="welcomeForm">
+
+            <section class="user-details">
+                <label for="nameInput">Enter your Name: </label>
+                <input type="text" id="nameInput">
+                
+                <label for="email">Enter your Email: </label>
+            <input type="email" id="email">
+            </section>
+
+            <article class="list">
+            <label for="lvl">Your Level: </label>                   
+            <select id="lvl" name="lvl">
+                <option value="">Select your level</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+            </article>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="welcomeMessage"></p>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
